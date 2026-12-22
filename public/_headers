@@ -1,0 +1,11 @@
+/*
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; connect-src 'self'; img-src 'self' data:
+
+/zh/case*
+  Cache-Control: private, no-store
+
+/en/case*
+  Cache-Control: private, no-store
